@@ -37,9 +37,9 @@ The Raintree Venue, Harare, Zimbabwe**, with directions to **1 Langhorn Lane,
 Umwinsidale**. Times are local to Harare (UTC+02:00).
 
 The personal story, full schedule, transport arrangements,
-bridal party headshots, honeymoon fund and guest arrangements
+bridal party headshots and guest arrangements
 are visibly marked as awaiting confirmation. Replace those messages only with
-approved information. There is no payment integration or fund collection link.
+approved information. There is no payment processing on this website.
 
 The supplied SR monogram is edited into `src/images/monogram.png`, with a
 transparent background and muted green lettering to match the site. The bridal
@@ -68,6 +68,16 @@ chocolate, espresso and dark brown. Ladies are asked to wear elegant styles;
 gents can wear suits, blazers and smart attire in complementary shades.
 White, ivory, cream and any shade of white are explicitly excluded. Keep the
 Questions answer consistent with this page when updating the dress code.
+
+## Gifts
+
+`src/gifts.html` links to the couple's Wedding Shop registry and displays their
+approved bank transfer details. The supplied QR image is served locally from
+`src/images/gift-registry-qr.jpg`, with only excess side margins cropped.
+CSS multiply blending makes its white background match the site's sage without
+changing the QR pattern or removing its quiet border. Keep the QR destination
+consistent with the registry link when updating it. Gifts and transfers are
+handled outside this website; no payment details are collected from guests.
 
 ## International guest guide
 

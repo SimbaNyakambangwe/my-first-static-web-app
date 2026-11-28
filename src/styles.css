@@ -94,6 +94,14 @@ figcaption { font-size: 11px; letter-spacing: 0.06em; margin-top: 14px; text-ali
 .small-section { text-align: center; border-top: 1px solid var(--line); max-width: 900px; }
 .small-section p { max-width: 540px; margin-inline: auto; }
 .gifts { padding-block: 90px; }
+.gift-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; margin-top: 48px; text-align: left; }
+.gift-option { padding-top: 28px; border-top: 1px solid var(--line); }
+.gift-option h2 { font-size: 32px; margin-bottom: 16px; }
+.registry-qr { max-width: 320px; margin: 28px auto 0; }
+.registry-qr img { width: 100%; mix-blend-mode: multiply; }
+.bank-details { margin: 28px 0 0; }
+.bank-details dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; margin-top: 20px; }
+.bank-details dd { margin: 4px 0 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .questions { text-align: center; max-width: 860px; }
 .faq-list { margin-top: 55px; text-align: left; }
 details { border-bottom: 1px solid var(--line); }
@@ -178,7 +186,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .lightbox { padding: 14px; }
   .guest-tabs { gap: 6px; margin-bottom: 36px; font-size: 12px; }
   .guest-tabs a { padding: 8px 12px; }
-  .guide-grid, .activity-grid, .attire-layout { grid-template-columns: 1fr; }
+  .guide-grid, .activity-grid, .attire-layout, .gift-options { grid-template-columns: 1fr; }
   .guide-card { padding: 24px; }
   .guide-card figure { margin: -24px -24px 24px; }
   .guide-note { padding: 20px; }
