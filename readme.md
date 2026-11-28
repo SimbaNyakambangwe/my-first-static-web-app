@@ -78,6 +78,7 @@ CSS multiply blending makes its white background match the site's sage without
 changing the QR pattern or removing its quiet border. Keep the QR destination
 consistent with the registry link when updating it. Gifts and transfers are
 handled outside this website; no payment details are collected from guests.
+Guests can also bring a gift to the gifts table on the wedding day.
 
 ## International guest guide
 
