@@ -54,6 +54,7 @@ nav a:hover, nav a[aria-current="page"], .text-link:hover { text-decoration: und
 .story { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 95px; }
 .story > img { width: 100%; }
 .story-copy p:not(.eyebrow) { max-width: 360px; }
+.story-narrative { grid-column: 1 / -1; width: 100%; max-width: 680px; margin-inline: auto; }
 .pending { color: var(--muted); font-size: 14px; }
 .party-section { text-align: center; border-top: 1px solid var(--line); }
 .bridal-party { list-style: none; padding: 0; margin: 55px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 42px 24px; }

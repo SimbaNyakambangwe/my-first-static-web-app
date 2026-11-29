@@ -36,10 +36,12 @@ The confirmed invitation is **15 August 2027 at 11:30am,
 The Raintree Venue, Harare, Zimbabwe**, with directions to **1 Langhorn Lane,
 Umwinsidale**. Times are local to Harare (UTC+02:00).
 
-The personal story, full schedule, transport arrangements,
+The full schedule,
 bridal party headshots
 are visibly marked as awaiting confirmation. Replace those messages only with
 approved information. There is no payment processing on this website.
+The couple's approved story is displayed in `src/story.html`; preserve their
+wording when making layout changes.
 The Questions page confirms an adults-only wedding and permits only plus-ones
 already personally confirmed by the couple. Keep travel-plan guidance consistent
 with this policy.
