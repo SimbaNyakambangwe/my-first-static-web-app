@@ -91,7 +91,8 @@ tabs, supporting arrow keys, Home/End, direct fragment links and browser history
 Without JavaScript all categories remain visible and linked.
 An always-visible note above the categories explains that private drivers will
 be organised for international guests during their stay. Guests are encouraged
-to bring US dollar cash to pay their driver, budgeting roughly US$20 per day;
+to bring US dollar cash, budgeting roughly US$20 per day, with driver arrangements
+and payments managed centrally by the couple;
 this is an estimate, not a guaranteed rate.
 
 Descriptions are original summaries of the linked venues, checked in November
