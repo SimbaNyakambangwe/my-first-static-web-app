@@ -36,14 +36,16 @@ class Page(HTMLParser):
 
 
 class NavigationTests(unittest.TestCase):
-    def test_travel_form_collects_arrivals_without_accommodation(self):
+    def test_travel_form_collects_travel_dates_without_accommodation(self):
         page = Page(ROOT / "travel-plans.html")
         fields = {field["name"]: field for field in page.fields
                   if field.get("name") not in ("form-name", "bot-field")}
-        self.assertEqual(set(fields), {"name", "plus-ones", "arrival-date"})
+        self.assertEqual(set(fields), {"name", "plus-ones", "arrival-date", "departure-date"})
         self.assertIn("required", fields["name"])
         self.assertNotIn("required", fields["plus-ones"])
         self.assertNotIn("required", fields["arrival-date"])
+        self.assertNotIn("required", fields["departure-date"])
+        self.assertEqual(fields["departure-date"]["type"], "date")
 
     def test_menu_opens_pages_and_marks_the_current_page(self):
         pages = {path.name: Page(path) for path in ROOT.glob("*.html")}

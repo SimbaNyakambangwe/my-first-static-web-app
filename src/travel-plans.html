@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#d5d5c9">
-  <meta name="description" content="Share your Zimbabwe arrival date and plus-one names with Simbarashe &amp; Rujeko.">
+  <meta name="description" content="Share your Zimbabwe arrival and departure dates and confirmed plus-one names with Simbarashe &amp; Rujeko.">
   <link rel="stylesheet" href="styles.css">
   <title>Your travel plans | Simbarashe &amp; Rujeko</title>
 </head>
@@ -31,8 +31,8 @@
     <section class="section travel-plans page-section" id="travel-plans" aria-labelledby="travel-plans-title">
       <p class="eyebrow">Planning your visit</p>
       <h1 id="travel-plans-title">Your travel <em>plans.</em></h1>
-      <p>Let us know when you expect to arrive in Zimbabwe and who will be travelling with you.</p>
-      <p class="pending" id="arrival-note">This form helps us plan for your arrival and is not a wedding RSVP. Please book accommodation directly with your chosen hotel.</p>
+      <p>Let us know when you expect to arrive in and depart from Zimbabwe, and who will be travelling with you.</p>
+      <p class="pending" id="arrival-note">This form helps us plan for your stay and is not a wedding RSVP. Please book accommodation directly with your chosen hotel.</p>
       <form class="travel-form" name="travel-plans" method="POST" action="/travel-thanks.html" data-netlify="true" netlify-honeypot="bot-field" aria-describedby="arrival-note privacy-note">
         <input type="hidden" name="form-name" value="travel-plans">
         <p hidden><label>Leave this field blank <input name="bot-field" autocomplete="off"></label></p>
@@ -50,7 +50,12 @@
           <p class="field-hint" id="arrival-hint">Leave blank if your date is not confirmed yet.</p>
           <input id="arrival-date" name="arrival-date" type="date" aria-describedby="arrival-hint">
         </div>
-        <p class="pending" id="privacy-note">Your answers are stored in Netlify Forms for us to plan for your arrival. Please do not include passport or payment details.</p>
+        <div class="form-field">
+          <label for="departure-date">Expected departure date from Zimbabwe (optional)</label>
+          <p class="field-hint" id="departure-hint">Leave blank if your date is not confirmed yet.</p>
+          <input id="departure-date" name="departure-date" type="date" aria-describedby="departure-hint">
+        </div>
+        <p class="pending" id="privacy-note">Your answers are stored in Netlify Forms for us to plan for your stay. Please do not include passport or payment details.</p>
         <button class="button" type="submit">Send travel plans <span aria-hidden="true">&rarr;</span></button>
       </form>
     </section>

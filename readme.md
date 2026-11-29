@@ -5,7 +5,7 @@ served from `src/images/`; the source does not include external fonts, trackers,
 widgets or photo-CDN dependencies. Netlify adds its own hosting HUD to the live
 Free-plan pages. The Get directions button opens the locally hosted
 directions picture from the original reference; a separate link opens Google Maps.
-The travel-plans form collects names, optional plus-one names and arrival dates
+The travel-plans form collects names, optional plus-one names and arrival/departure dates
 through Netlify Forms. Wedding RSVP is intentionally omitted. Guests book their
 own accommodation directly; there is no central accommodation booking.
 
@@ -127,7 +127,7 @@ third-party widgets or image requests during normal page loading.
 
 The form in `src/travel-plans.html` uses native HTML validation and Netlify Forms,
 with a hidden honeypot for spam filtering. No JavaScript, browser-only storage,
-payment collection or external form account is required. Arrival dates can be
+payment collection or external form account is required. Arrival and departure dates can be
 left blank when not yet confirmed. Plus-one names are optional, one per line.
 Only the full name is required. Accommodation interest is no longer collected.
 Keep the existing `travel-plans` form identity so earlier responses are preserved;
