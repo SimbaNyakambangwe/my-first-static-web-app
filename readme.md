@@ -89,7 +89,7 @@ Guests can also bring a gift to the gifts table on the wedding day.
 and Shopping categories. `src/guests.js` enhances the ordinary section links into accessible
 tabs, supporting arrow keys, Home/End, direct fragment links and browser history.
 Without JavaScript all categories remain visible and linked.
-An always-visible note above the categories explains that private drivers will
+A note in Flights, below the Before you travel card, explains that private drivers will
 be organised for international guests during their stay. Guests are encouraged
 to bring US dollar cash, budgeting roughly US$20 per day, with driver arrangements
 and payments managed centrally by the couple;
