@@ -37,9 +37,12 @@ The Raintree Venue, Harare, Zimbabwe**, with directions to **1 Langhorn Lane,
 Umwinsidale**. Times are local to Harare (UTC+02:00).
 
 The personal story, full schedule, transport arrangements,
-bridal party headshots and guest arrangements
+bridal party headshots
 are visibly marked as awaiting confirmation. Replace those messages only with
 approved information. There is no payment processing on this website.
+The Questions page confirms an adults-only wedding and permits only plus-ones
+already personally confirmed by the couple. Keep travel-plan guidance consistent
+with this policy.
 
 The supplied SR monogram is edited into `src/images/monogram.png`, with a
 transparent background and muted green lettering to match the site. The bridal
@@ -86,6 +89,10 @@ Guests can also bring a gift to the gifts table on the wedding day.
 and Shopping categories. `src/guests.js` enhances the ordinary section links into accessible
 tabs, supporting arrow keys, Home/End, direct fragment links and browser history.
 Without JavaScript all categories remain visible and linked.
+An always-visible note above the categories explains that private drivers will
+be organised for international guests during their stay. Guests are encouraged
+to bring US dollar cash to pay their driver, budgeting roughly US$20 per day;
+this is an estimate, not a guaranteed rate.
 
 Descriptions are original summaries of the linked venues, checked in November
 2026. Confirm routes and venue offerings again before the August 2027 wedding.
