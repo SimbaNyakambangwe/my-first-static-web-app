@@ -70,11 +70,11 @@ close. FAQs use native keyboard-accessible disclosure elements.
 ## Dress code
 
 `src/dress-code.html` is linked from every shared menu, immediately after The
-wedding. It displays the supplied attire guide from `src/images/dress-code.jpg`
+wedding. It displays the colour guide from `src/images/dress-code.jpg`
 without cropping, with a full-size image link and readable HTML guidance.
 The confirmed palette is champagne beige, taupe, mocha, caramel, cognac,
-chocolate, espresso and dark brown. Ladies are asked to wear elegant styles;
-gents can wear suits, blazers and smart attire in complementary shades.
+chocolate, espresso and dark brown. Guests can choose any outfit style;
+the poster's outfits illustrate colours, not required styles.
 White, ivory, cream and any shade of white are explicitly excluded. Keep the
 Questions answer consistent with this page when updating the dress code.
 
