@@ -48,8 +48,9 @@ with this policy.
 
 The supplied SR monogram is edited into `src/images/monogram.png`, with a
 transparent background and muted green lettering to match the site. The bridal
-party is linked from the story page and includes 12 named cards, including the final
-member marked TBC. To add a headshot, save it in `src/images/` and replace that
+party is linked from the story page and includes 11 named cards; the TBC card
+has been removed. Simon, Tarrell and Itai use the supplied portraits cropped to
+the existing 4:5 framing. To add a headshot, save it in `src/images/` and replace that
 member's `headshot-placeholder` div with an image using `class="headshot"` and
 descriptive alt text; keep the adjacent name heading.
 
