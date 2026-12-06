@@ -59,6 +59,7 @@ nav a:hover, nav a[aria-current="page"], .text-link:hover { text-decoration: und
 .party-section { text-align: center; border-top: 1px solid var(--line); }
 .bridal-party { list-style: none; padding: 0; margin: 55px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 42px 24px; }
 .bridal-party h3 { font-size: 25px; margin: 16px 0 0; }
+.party-role { font-size: 12px; color: var(--muted); margin: 4px 0 0; }
 .headshot-placeholder, .headshot { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .headshot-placeholder { background: var(--paper); border: 1px dashed var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 12px; color: var(--muted); }
 .headshot-placeholder span:first-child { font-family: var(--serif); font-size: 66px; line-height: 1; }
