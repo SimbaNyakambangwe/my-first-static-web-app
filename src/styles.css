@@ -71,6 +71,9 @@ nav a:hover, nav a[aria-current="page"], .text-link:hover { text-decoration: und
 .gallery-photo { display: block; overflow: hidden; }
 .gallery-photo img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; transition: transform 0.3s; }
 .gallery-photo:hover img { transform: scale(1.025); }
+.gallery-section .gallery { display: block; columns: 4; column-gap: 18px; }
+.gallery-section .gallery-photo { break-inside: avoid; margin: 0 0 18px; }
+.gallery-section .gallery-photo img { aspect-ratio: auto; height: auto; }
 .schedule { text-align: center; }
 .schedule-row { display: flex; align-items: center; justify-content: center; gap: 55px; max-width: 650px; margin: 45px auto 28px; padding: 30px 0; border-block: 1px solid var(--line); text-align: left; }
 .schedule-row p { margin: 0; }
@@ -177,6 +180,8 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .headshot-placeholder span:first-child { font-size: 50px; }
   .gallery { grid-template-columns: 1fr 1fr; gap: 14px; }
   .gallery-photo:nth-child(even) { margin-top: 30px; }
+  .gallery-section .gallery { columns: 2; column-gap: 14px; }
+  .gallery-section .gallery-photo { margin: 0 0 14px; }
   .schedule-row { gap: 25px; }
   .schedule-time { font-size: 28px; }
   .schedule-row h3 { font-size: 24px; }
