@@ -60,8 +60,8 @@ back link returns to `story.html`. The home page redirects previously shared
 section links such as `/#party` and `/#travel-plans` to their new pages when
 JavaScript is available. All new menu links work without JavaScript.
 
-The gallery contains 14 local photographs in responsive columns, preserving
-portrait and landscape framing. The ten additional photos are resized to a
+The gallery contains 24 local photographs in responsive columns, preserving
+portrait and landscape framing. The twenty additional photos are resized to a
 maximum 1800-pixel edge, subtly enhanced and exported without source EXIF metadata.
 Gallery links open the full local photographs without JavaScript; JavaScript
 adds a native modal viewer with previous/next controls, arrow keys and Escape to
